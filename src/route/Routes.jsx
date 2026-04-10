@@ -2,6 +2,7 @@ import { createBrowserRouter } from "react-router";
 import Homepage from "../pages/homepage/Homepage";
 import Books from "../pages/Books/Books";
 import MainLayout from "../layout/mainlayout";
+import ErrorPage from "../pages/ErrorPage/Errorpage";
 
 export const router = createBrowserRouter([
   {
@@ -16,6 +17,8 @@ export const router = createBrowserRouter([
         path: "/Books",
         element: <Books />,
       }
-    ]
+    ],
+    errorElement: <ErrorPage />
+    
   },
 ]);
